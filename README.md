@@ -41,8 +41,8 @@ Razvijamo moderno spletno stran, ki bo omogočala:
 
 | Developer | Team |
 |---|---|
-| 👑 **Justin** | Development |
-| ⚡ **Blaž** | Development |
+|  **Justin - odstop iz skupine** | Development |
+| 👑 **Blaž** | Development |
 | 🔥 **Tijan** | Development |
 
 **3 DEVELOPERS. 1 VISION. ZERO LIMITS.**
