@@ -1,5 +1,5 @@
 ## 🌐 Objavljena spletna stran
-Spletna stran je dostopna na GitHub Pages: [https://justinv030s.github.io/DetailX-Garage/](https://justinv030s.github.io/DetailX-Garage/)
+Spletna stran je dostopna na GitHub Pages: [https://blaz-source-full.github.io/DetailX-Garage/)
 
 # 🏎️ DETAILX GARAGE
 ### BEYOND CLEAN. BEYOND ORDINARY.
@@ -41,9 +41,9 @@ Razvijamo moderno spletno stran, ki bo omogočala:
 
 | Developer | Team |
 |---|---|
-|  **Justin - odstop iz skupine** | Development |
 | 👑 **Blaž** | Development |
 | 🔥 **Tijan** | Development |
+|  **~~Justin~~** | Development |
 
 **3 DEVELOPERS. 1 VISION. ZERO LIMITS.**
 
